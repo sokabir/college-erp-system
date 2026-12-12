@@ -320,22 +320,4 @@ This is a college project. For any suggestions or improvements, please contact t
 
 This project is created for educational purposes as part of a college project.
 
-## 👨‍💻 Project Team
-
-[Add your team member names and roles here]
-
-## 📞 Contact
-
-For any queries regarding this project, please contact:
-- Email: [your-email@example.com]
-- GitHub: [your-github-profile]
-
-## 🙏 Acknowledgments
-
-- Thanks to our college faculty for guidance
-- Open source community for amazing tools and libraries
-- All team members for their dedication and hard work
-
----
-
 **Note**: This is a college project created for educational purposes. The payment system is simulated and does not process real transactions.
